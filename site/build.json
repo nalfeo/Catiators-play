@@ -1,16 +1,16 @@
 {
   "source_repository": "nalfeo/Catiators",
-  "source_commit": "503d348097cc44c953bdf8c65f8b092d8d033427",
+  "source_commit": "40cefbbac5eea44b50cf5c9c5e515bb8e1a157cd",
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@503d348097cc44c953bdf8c65f8b092d8d033427",
+    "release": "catiators@40cefbbac5eea44b50cf5c9c5e515bb8e1a157cd",
     "sentry": true
   },
-  "published_utc": "2026-11-30T05:50:43.869642+00:00",
-  "previous_public_commit": "38dec672f5051083f8f0edc19e8e7a074b9f71ce",
+  "published_utc": "2026-11-30T07:16:40.648619+00:00",
+  "previous_public_commit": "99cad1b2656eed4d6580f84b1691814219f273cc",
   "build_origin": "local_linux",
   "source_ci_run": null,
   "source_ci_result": "not_run",
-  "source_validation": "Ubuntu release gate cc8e6515c4e44c90b5b7719444e913ce and Chromium all-assets run 890bc77e5db0440e9556dce1957ce895 at 503d348097cc44c953bdf8c65f8b092d8d033427"
+  "source_validation": "Linux automatic release gate 190fcde9686f4f1390b7c8dfbf3586fc. Chromium verified Furniture shop, room skins, wave 1 and profile reload."
 }
