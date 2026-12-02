@@ -152,7 +152,7 @@ body {
 /* A bounded module worker keeps startup decoding off the UI thread. */
 (() => {
     "use strict";
-    const assets = {"files":{"index.pck":{"url":"startup/b293f79785170586133e9b52c1056ffbe870b5c6cfb6aa40f92422f34459c12f.br","bytes":12168260,"sha256":"b293f79785170586133e9b52c1056ffbe870b5c6cfb6aa40f92422f34459c12f","decoded_bytes":23757616},"index.wasm":{"url":"startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br","bytes":6902599,"sha256":"cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2","decoded_bytes":39514754}},"worker":"decoder-1f3f5cb2ddf05d6b/worker-346e8a1718212379.js"};
+    const assets = {"files":{"index.pck":{"url":"startup/ebc7c5f6918891a141ad00856851e60c18298af0b2f2a1bb1d7e47242f668057.br","bytes":12164763,"sha256":"ebc7c5f6918891a141ad00856851e60c18298af0b2f2a1bb1d7e47242f668057","decoded_bytes":23757616},"index.wasm":{"url":"startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br","bytes":6902599,"sha256":"cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2","decoded_bytes":39514754}},"worker":"decoder-1f3f5cb2ddf05d6b/worker-346e8a1718212379.js"};
     const originalFetch = window.fetch.bind(window);
     const pending = new Map();
     let worker = null, nextId = 1;
@@ -488,7 +488,7 @@ body {
 <script id="catiators-startup" type="application/x-catiators-startup">
 const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "index", "experimentalVK": false, "fileSizes": {"index.pck": 23757616, "index.wasm": 39514754}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4};
 const GODOT_THREADS_ENABLED = false;
-const GAME_PACK_URL = "index.pck?v=387722dc9b3a04ff9e781244117e593a723205569c3d9e8ac485a006a10beb0c";
+const GAME_PACK_URL = "index.pck?v=98d4c6eb206b70100b20cc3842c150d142f60400652937ff1b041348b039bac7";
 GODOT_CONFIG.fileSizes[GAME_PACK_URL] = GODOT_CONFIG.fileSizes["index.pck"];
 window.catiatorsDiagnostics.prepare(GODOT_CONFIG);
 const engine = new Engine(GODOT_CONFIG);
@@ -674,7 +674,7 @@ window.catiatorsDiagnostics.stage("feature_missing");
 /* Local recovery breadcrumbs; opt-in counters share through the consent-gated recorder. */
 (() => {
     "use strict";
-    const build = {"release": "catiators@1cbc5fe82fdd3c6a9bfa54afebf186c4c59f9c10", "pack_bytes": 23757616};
+    const build = {"release": "catiators@65363cabe6fd74a283ea2a5dcfc528164b4e12a2", "pack_bytes": 23757616};
     const query = new URLSearchParams(location.search);
     const enabled = query.get("diagnostics") === "1";
     const recovery = query.get("diagnostics") === "read";

@@ -1,16 +1,16 @@
 {
   "source_repository": "nalfeo/Catiators",
-  "source_commit": "1cbc5fe82fdd3c6a9bfa54afebf186c4c59f9c10",
+  "source_commit": "65363cabe6fd74a283ea2a5dcfc528164b4e12a2",
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@1cbc5fe82fdd3c6a9bfa54afebf186c4c59f9c10",
+    "release": "catiators@65363cabe6fd74a283ea2a5dcfc528164b4e12a2",
     "sentry": true
   },
-  "published_utc": "2026-12-01T23:01:35.619671+00:00",
-  "previous_public_commit": "82fc39b60c014fb19488c5f0dfd44121e1cf162b",
+  "published_utc": "2026-12-02T05:19:50.870618+00:00",
+  "previous_public_commit": "aa6cd61cc443457e0e37bc8e0822c3ba4d24c805",
   "build_origin": "local_windows",
   "source_ci_run": null,
   "source_ci_result": "not_run",
-  "source_validation": "Local Linux source gate a1fbc52df06540798364dcbdf7cd88aa passed 1116 Python tests, 2798 Godot tests and six seeded cases. Local Chromium delivery passed with optional content enabled and blocked."
+  "source_validation": "Windows delta gate 9fabaa75c14a46329941e0910128097c passed 1118 Python tests, 2798 Godot tests and six seeded smoke cases. Exact Web export passed after regenerating its derived texture cache. Local Chromium passed with optional content enabled and blocked."
 }
