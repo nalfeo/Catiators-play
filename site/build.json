@@ -1,16 +1,16 @@
 {
   "source_repository": "nalfeo/Catiators",
-  "source_commit": "65363cabe6fd74a283ea2a5dcfc528164b4e12a2",
+  "source_commit": "34804f3a35e8f4396aaf8ee044296a7b15c11025",
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@65363cabe6fd74a283ea2a5dcfc528164b4e12a2",
+    "release": "catiators@34804f3a35e8f4396aaf8ee044296a7b15c11025",
     "sentry": true
   },
-  "published_utc": "2026-12-02T05:19:50.870618+00:00",
-  "previous_public_commit": "aa6cd61cc443457e0e37bc8e0822c3ba4d24c805",
-  "build_origin": "local_windows",
+  "published_utc": "2026-12-03T16:04:22.358222+00:00",
+  "previous_public_commit": "ee036eb3bff47a426e7dae87a441ae70b003ab4e",
+  "build_origin": "local_linux",
   "source_ci_run": null,
   "source_ci_result": "not_run",
-  "source_validation": "Windows delta gate 9fabaa75c14a46329941e0910128097c passed 1118 Python tests, 2798 Godot tests and six seeded smoke cases. Exact Web export passed after regenerating its derived texture cache. Local Chromium passed with optional content enabled and blocked."
+  "source_validation": "Linux source gate 105764066bf848f08a3e90e4d3ce3c73 passed (1178 Python tests, 2824 Godot tests, smoke, and Web). Linux telemetry-enabled release export 497d5d2fc2324a39b5c32ffb4f51e33e passed. Windows Chromium local browser delivery check passed, including blocked deferred assets, first-wave keyboard input, resolution reload, and profile migration."
 }
