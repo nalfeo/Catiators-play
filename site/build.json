@@ -1,16 +1,16 @@
 {
   "source_repository": "nalfeo/Catiators",
-  "source_commit": "0508e4f636f0f67dc18076788f4219c986b0d757",
+  "source_commit": "6b1f86f589a249cf3f02c08840f61fb0219ee8fe",
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@0508e4f636f0f67dc18076788f4219c986b0d757",
+    "release": "catiators@6b1f86f589a249cf3f02c08840f61fb0219ee8fe",
     "sentry": true
   },
-  "published_utc": "2026-12-04T04:46:56.281087+00:00",
-  "previous_public_commit": "45b6ac0eff04c2f18b8e26b3226ed941969d3107",
-  "build_origin": "local_linux",
+  "published_utc": "2026-12-04T07:14:01.448096+00:00",
+  "previous_public_commit": "b981d66f1c6d539715841b149d1b067f671a1490",
+  "build_origin": "local_windows",
   "source_ci_run": null,
   "source_ci_result": "not_run",
-  "source_validation": "Linux delta gate 9e6bde51a4c044febf4951948287265f passed on the exact source. Configured Linux export 1d40a0362b3e4880a39c29789a4181f3 and Windows Chromium local delivery smoke passed."
+  "source_validation": "Ubuntu 24.04 automatic delta gate 461c077045154c7081cc7afa29b83c9d passed on clean source 6b1f86f5, including all selected Godot, Python, gameplay smoke and Web export checks. Windows staging verified all 3709 manifest files against the Linux export."
 }

@@ -152,7 +152,7 @@ body {
 /* A bounded module worker keeps startup decoding off the UI thread. */
 (() => {
     "use strict";
-    const assets = {"files":{"index.pck":{"url":"startup/87fa4b2e774d57962ce1f084d78b30ebeec62f2725d550973878afcd30167d22.br","bytes":12227846,"sha256":"87fa4b2e774d57962ce1f084d78b30ebeec62f2725d550973878afcd30167d22","decoded_bytes":23828784},"index.wasm":{"url":"startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br","bytes":6902599,"sha256":"cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2","decoded_bytes":39514754}},"worker":"decoder-1f3f5cb2ddf05d6b/worker-346e8a1718212379.js"};
+    const assets = {"files":{"index.pck":{"url":"startup/786cbe72435ac091a0dad6b3c2fd24df9b1e93328c0634ee315f695c841919e0.br","bytes":12233097,"sha256":"786cbe72435ac091a0dad6b3c2fd24df9b1e93328c0634ee315f695c841919e0","decoded_bytes":23835440},"index.wasm":{"url":"startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br","bytes":6902599,"sha256":"cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2","decoded_bytes":39514754}},"worker":"decoder-1f3f5cb2ddf05d6b/worker-346e8a1718212379.js"};
     const originalFetch = window.fetch.bind(window);
     const pending = new Map();
     let worker = null, nextId = 1;
@@ -486,9 +486,9 @@ body {
 
 </script>
 <script id="catiators-startup" type="application/x-catiators-startup">
-const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "index", "experimentalVK": false, "fileSizes": {"index.pck": 23828784, "index.wasm": 39514754}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4};
+const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "index", "experimentalVK": false, "fileSizes": {"index.pck": 23835440, "index.wasm": 39514754}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4};
 const GODOT_THREADS_ENABLED = false;
-const GAME_PACK_URL = "index.pck?v=3df25c031e84277e215cd0f8cd2276c036231097c5fd881150f7fb69e9af1447";
+const GAME_PACK_URL = "index.pck?v=eb45caf18b587a52b20b880e68d4f22a66f3e7dde3fb15e1758b738ee1f2a771";
 GODOT_CONFIG.fileSizes[GAME_PACK_URL] = GODOT_CONFIG.fileSizes["index.pck"];
 window.catiatorsDiagnostics.prepare(GODOT_CONFIG);
 const engine = new Engine(GODOT_CONFIG);
@@ -674,7 +674,7 @@ window.catiatorsDiagnostics.stage("feature_missing");
 /* Local recovery breadcrumbs; opt-in counters share through the consent-gated recorder. */
 (() => {
     "use strict";
-    const build = {"release": "catiators@0508e4f636f0f67dc18076788f4219c986b0d757", "pack_bytes": 23828784};
+    const build = {"release": "catiators@6b1f86f589a249cf3f02c08840f61fb0219ee8fe", "pack_bytes": 23835440};
     const query = new URLSearchParams(location.search);
     const enabled = query.get("diagnostics") === "1";
     const recovery = query.get("diagnostics") === "read";
