@@ -1,16 +1,16 @@
 {
   "source_repository": "nalfeo/Catiators",
-  "source_commit": "34804f3a35e8f4396aaf8ee044296a7b15c11025",
+  "source_commit": "0508e4f636f0f67dc18076788f4219c986b0d757",
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@34804f3a35e8f4396aaf8ee044296a7b15c11025",
+    "release": "catiators@0508e4f636f0f67dc18076788f4219c986b0d757",
     "sentry": true
   },
-  "published_utc": "2026-12-03T16:04:22.358222+00:00",
-  "previous_public_commit": "ee036eb3bff47a426e7dae87a441ae70b003ab4e",
+  "published_utc": "2026-12-04T04:46:56.281087+00:00",
+  "previous_public_commit": "45b6ac0eff04c2f18b8e26b3226ed941969d3107",
   "build_origin": "local_linux",
   "source_ci_run": null,
   "source_ci_result": "not_run",
-  "source_validation": "Linux source gate 105764066bf848f08a3e90e4d3ce3c73 passed (1178 Python tests, 2824 Godot tests, smoke, and Web). Linux telemetry-enabled release export 497d5d2fc2324a39b5c32ffb4f51e33e passed. Windows Chromium local browser delivery check passed, including blocked deferred assets, first-wave keyboard input, resolution reload, and profile migration."
+  "source_validation": "Linux delta gate 9e6bde51a4c044febf4951948287265f passed on the exact source. Configured Linux export 1d40a0362b3e4880a39c29789a4181f3 and Windows Chromium local delivery smoke passed."
 }
