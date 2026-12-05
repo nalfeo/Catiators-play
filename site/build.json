@@ -1,16 +1,16 @@
 {
   "source_repository": "nalfeo/Catiators",
-  "source_commit": "6b1f86f589a249cf3f02c08840f61fb0219ee8fe",
+  "source_commit": "19cdda135e6177752442d83572b5b3f8d4de41a2",
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@6b1f86f589a249cf3f02c08840f61fb0219ee8fe",
+    "release": "catiators@19cdda135e6177752442d83572b5b3f8d4de41a2",
     "sentry": true
   },
-  "published_utc": "2026-12-04T07:14:01.448096+00:00",
-  "previous_public_commit": "b981d66f1c6d539715841b149d1b067f671a1490",
+  "published_utc": "2026-12-05T20:25:16.286681+00:00",
+  "previous_public_commit": "8f6acf8152b98df4975646fbe17d42915dc30552",
   "build_origin": "local_windows",
   "source_ci_run": null,
   "source_ci_result": "not_run",
-  "source_validation": "Ubuntu 24.04 automatic delta gate 461c077045154c7081cc7afa29b83c9d passed on clean source 6b1f86f5, including all selected Godot, Python, gameplay smoke and Web export checks. Windows staging verified all 3709 manifest files against the Linux export."
+  "source_validation": "Windows acceptance dfda53d4f233489dbf31b675ff941804 on 19cdda13: 1,200 Python and 2,877 Godot tests, gameplay smoke, and Web export passed. Playtest release export verified 3,736 files. Local Edge loaded all 27 Arena Maker textures and reopened a saved draft after reload."
 }
