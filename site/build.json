@@ -1,16 +1,16 @@
 {
   "source_repository": "nalfeo/Catiators",
-  "source_commit": "19cdda135e6177752442d83572b5b3f8d4de41a2",
+  "source_commit": "7ca4a7a1bc9a985f7e5917542fcb48a482ea92ff",
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@19cdda135e6177752442d83572b5b3f8d4de41a2",
+    "release": "catiators@7ca4a7a1bc9a985f7e5917542fcb48a482ea92ff",
     "sentry": true
   },
-  "published_utc": "2026-12-05T20:25:16.286681+00:00",
-  "previous_public_commit": "8f6acf8152b98df4975646fbe17d42915dc30552",
+  "published_utc": "2026-12-06T00:03:00.730774+00:00",
+  "previous_public_commit": "f4d7c9044fcf3178d2ed0e9139d7db67a346a3c9",
   "build_origin": "local_windows",
   "source_ci_run": null,
   "source_ci_result": "not_run",
-  "source_validation": "Windows acceptance dfda53d4f233489dbf31b675ff941804 on 19cdda13: 1,200 Python and 2,877 Godot tests, gameplay smoke, and Web export passed. Playtest release export verified 3,736 files. Local Edge loaded all 27 Arena Maker textures and reopened a saved draft after reload."
+  "source_validation": "Windows acceptance 375574517b96497c9936c2c0aaf8bdbe for 7ca4a7a1bc9a985f7e5917542fcb48a482ea92ff; 1201 Python, 2436 Godot and six seeded gameplay smoke cases passed. Edge Arena Maker editor passed on this exact export; all 3736 game file hashes verified."
 }
