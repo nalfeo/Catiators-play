@@ -1,16 +1,16 @@
 {
   "source_repository": "nalfeo/Catiators",
-  "source_commit": "7ca4a7a1bc9a985f7e5917542fcb48a482ea92ff",
+  "source_commit": "9de9ec409726a0101ab1c34b742d30d264ed5d5a",
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@7ca4a7a1bc9a985f7e5917542fcb48a482ea92ff",
+    "release": "catiators@9de9ec409726a0101ab1c34b742d30d264ed5d5a",
     "sentry": true
   },
-  "published_utc": "2026-12-06T00:03:00.730774+00:00",
-  "previous_public_commit": "f4d7c9044fcf3178d2ed0e9139d7db67a346a3c9",
+  "published_utc": "2026-12-07T22:20:11.228305+00:00",
+  "previous_public_commit": "2f9f0c41dc03f75ba6b04f5a62649d639f14432c",
   "build_origin": "local_windows",
   "source_ci_run": null,
   "source_ci_result": "not_run",
-  "source_validation": "Windows acceptance 375574517b96497c9936c2c0aaf8bdbe for 7ca4a7a1bc9a985f7e5917542fcb48a482ea92ff; 1201 Python, 2436 Godot and six seeded gameplay smoke cases passed. Edge Arena Maker editor passed on this exact export; all 3736 game file hashes verified."
+  "source_validation": "Windows delta acceptance 644ba4f252684d059aa360f09e78c206 and local Edge Arena Maker browser smoke"
 }
