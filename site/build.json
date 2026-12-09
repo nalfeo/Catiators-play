@@ -1,16 +1,16 @@
 {
   "source_repository": "nalfeo/Catiators",
-  "source_commit": "9de9ec409726a0101ab1c34b742d30d264ed5d5a",
+  "source_commit": "644051d97eb91963f238ef91a153bb69612ed3d0",
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@9de9ec409726a0101ab1c34b742d30d264ed5d5a",
+    "release": "catiators@644051d97eb91963f238ef91a153bb69612ed3d0",
     "sentry": true
   },
-  "published_utc": "2026-12-07T22:20:11.228305+00:00",
-  "previous_public_commit": "2f9f0c41dc03f75ba6b04f5a62649d639f14432c",
+  "published_utc": "2026-12-09T01:03:43.247263+00:00",
+  "previous_public_commit": "e9f499d895df77f0e9c5ece404cf805bc0e78ca4",
   "build_origin": "local_windows",
   "source_ci_run": null,
   "source_ci_result": "not_run",
-  "source_validation": "Windows delta acceptance 644ba4f252684d059aa360f09e78c206 and local Edge Arena Maker browser smoke"
+  "source_validation": "local-gate-20261209T004714Z-dcd3b266"
 }
