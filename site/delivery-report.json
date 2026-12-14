@@ -1,34 +1,36 @@
 {
   "schema": 1,
-  "source_pack_sha256": "0ece19358051bc9d90ed36222a8e88983514e0b2990f8c59c7fb0a7d335ab03a",
-  "startup_pack_bytes": 23892320,
-  "startup_pack_gzip_bytes": 13473995,
-  "required_assets": 290,
-  "deferred_assets": 1884,
+  "source_pack_sha256": "b901862c0cd99c4b18699a977e1987566fa9cfa2ae85395722f5e9540f57748d",
+  "startup_pack_bytes": 80614032,
+  "startup_pack_gzip_bytes": 68848530,
+  "required_assets": 1747,
+  "deferred_assets": 427,
   "category_bytes": {
-    "other": 18490554,
-    "imported": 4807420
+    "other": 65819685,
+    "imported": 14021802
   },
-  "required_transfer_bytes": 19944773,
-  "budget_bytes": 20000000,
+  "required_transfer_bytes": 74867505,
+  "budget_bytes": 75000000,
   "startup": {
     "files": {
       "index.pck": {
-        "url": "startup/1195d00572c9e0b5d9ba8f77169cc47f1e831ba50306c251b580efab704dc7bc.br",
-        "bytes": 12180331,
-        "sha256": "1195d00572c9e0b5d9ba8f77169cc47f1e831ba50306c251b580efab704dc7bc",
-        "decoded_bytes": 23892320
+        "url": "startup/09165546eaadbf2eeb25e51c4848e4bf7d1c5ddd52a61f35e936245b71f28841.br",
+        "bytes": 67102490,
+        "sha256": "09165546eaadbf2eeb25e51c4848e4bf7d1c5ddd52a61f35e936245b71f28841",
+        "decoded_bytes": 80614032,
+        "decoded_sha256": "e73724f0af19991ebcc022f8615c39fdfcc8239209b1655032a5823f20370f37"
       },
       "index.wasm": {
         "url": "startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br",
         "bytes": 6902599,
         "sha256": "cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2",
-        "decoded_bytes": 39514754
+        "decoded_bytes": 39514754,
+        "decoded_sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
       }
     },
-    "worker": "decoder-1f3f5cb2ddf05d6b/worker-346e8a1718212379.js"
+    "worker": "decoder-1f3f5cb2ddf05d6b/worker-cd76be0a90f19096.js"
   },
-  "shell_upper_bound_bytes": 861843,
+  "shell_upper_bound_bytes": 862416,
   "transport": "brotli-worker",
   "pillow": "12.3.0"
 }
