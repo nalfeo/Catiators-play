@@ -1,16 +1,16 @@
 {
   "source_repository": "nalfeo/Catiators",
-  "source_commit": "8985b5b5a03c3ac2b101281970de5d8a20a3120e",
+  "source_commit": "d96d234c3041aaba5402ddd626934d3619a08cb3",
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@8985b5b5a03c3ac2b101281970de5d8a20a3120e",
+    "release": "catiators@d96d234c3041aaba5402ddd626934d3619a08cb3",
     "sentry": true
   },
-  "published_utc": "2026-12-14T07:11:25.221481+00:00",
-  "previous_public_commit": "3e948fdf792ef5a0449470ceb44eb262c2c80726",
+  "published_utc": "2026-12-14T21:56:50.689538+00:00",
+  "previous_public_commit": "8ee70dedc837087abcedd052da8fc453d129c4d0",
   "build_origin": "local_windows",
   "source_ci_run": null,
   "source_ci_result": "not_run",
-  "source_validation": "local-windows-gate-d22fdd4a86284fe7ad559511d212ff98"
+  "source_validation": "local-windows-gate-ec4b83ab811341fd85b6243030170019"
 }

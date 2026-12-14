@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "source_pack_sha256": "b901862c0cd99c4b18699a977e1987566fa9cfa2ae85395722f5e9540f57748d",
-  "startup_pack_bytes": 80614032,
-  "startup_pack_gzip_bytes": 68848530,
+  "source_pack_sha256": "1052947d3657b7379d2bdd8e7c6b2e75f2b026f73a0f3f4a932bde2bc12a9075",
+  "startup_pack_bytes": 80632704,
+  "startup_pack_gzip_bytes": 68850402,
   "required_assets": 1747,
-  "deferred_assets": 427,
+  "deferred_assets": 439,
   "category_bytes": {
-    "other": 65819685,
+    "other": 65836952,
     "imported": 14021802
   },
-  "required_transfer_bytes": 74867505,
+  "required_transfer_bytes": 74874821,
   "budget_bytes": 75000000,
   "startup": {
     "files": {
       "index.pck": {
-        "url": "startup/09165546eaadbf2eeb25e51c4848e4bf7d1c5ddd52a61f35e936245b71f28841.br",
-        "bytes": 67102490,
-        "sha256": "09165546eaadbf2eeb25e51c4848e4bf7d1c5ddd52a61f35e936245b71f28841",
-        "decoded_bytes": 80614032,
-        "decoded_sha256": "e73724f0af19991ebcc022f8615c39fdfcc8239209b1655032a5823f20370f37"
+        "url": "startup/e263224d1b63df6a0f097997ae4399d3d60e450373ba4f7ca27beee2fe0020a4.br",
+        "bytes": 67108651,
+        "sha256": "e263224d1b63df6a0f097997ae4399d3d60e450373ba4f7ca27beee2fe0020a4",
+        "decoded_bytes": 80632704,
+        "decoded_sha256": "9e5790ec08793c93e419ea1c03bac07fbaba81b65ce5f2603f1589736f644a0d"
       },
       "index.wasm": {
         "url": "startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br",
@@ -30,7 +30,7 @@
     },
     "worker": "decoder-1f3f5cb2ddf05d6b/worker-cd76be0a90f19096.js"
   },
-  "shell_upper_bound_bytes": 862416,
+  "shell_upper_bound_bytes": 863571,
   "transport": "brotli-worker",
   "pillow": "12.3.0"
 }
