@@ -1,16 +1,16 @@
 {
   "source_repository": "nalfeo/Catiators",
-  "source_commit": "5aa4ce6d4ad36bdb05e342d92c156d23cf367de8",
+  "source_commit": "ffc36ca7d97148ab6c9a54bec36052b5e8288790",
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@5aa4ce6d4ad36bdb05e342d92c156d23cf367de8",
+    "release": "catiators@ffc36ca7d97148ab6c9a54bec36052b5e8288790",
     "sentry": true
   },
-  "published_utc": "2026-12-15T07:36:40.511862+00:00",
-  "previous_public_commit": "69a1316076c43f052f27cf6c314e38b81d31717a",
+  "published_utc": "2026-12-20T21:48:35.387142+00:00",
+  "previous_public_commit": "4d89917e367d09f40c8b423d3632f636584accdf",
   "build_origin": "local_windows",
   "source_ci_run": null,
   "source_ci_result": "not_run",
-  "source_validation": "Windows delta check 3f4825102b1145c3ac5b623a40c49068 for 5aa4ce6d: Python, Godot and gameplay smoke passed. Same-source Web recovery 7d8c78f525cb4f358a4a5aced946ea94 passed. Release export 024b5394dc7c4042b64f759277fe8214 and local Chromium 2cb8cee470f04680bea5cd2e5052fdc4 passed."
+  "source_validation": "Windows release gate 90c76500d8284fcfb3f834b0d265c568 passed on ffc36ca7d97148ab6c9a54bec36052b5e8288790. Chromium check_web_delivery.cjs --all-assets WEB_DELIVERY_BROWSER_OK. Export 3830 verified files."
 }
