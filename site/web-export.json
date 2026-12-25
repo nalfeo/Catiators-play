@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "build_version": "2026.12.20-dev",
+  "build_version": "2026.12.24-dev",
   "engine": "4.7.2.stable.official.ed1daf0bf",
   "preset": "Web",
   "mode": "release",
@@ -10,30 +10,30 @@
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@ffc36ca7d97148ab6c9a54bec36052b5e8288790",
+    "release": "catiators@9f74ec1c6aa3182925de722047d2ec26623ec140",
     "sentry": true
   },
   "delivery": {
     "schema": 1,
-    "source_pack_sha256": "503d56bbae80374175083c7920f8ee56d43b03b3620c5188768557c10cc49ce6",
-    "startup_pack_bytes": 80756304,
-    "startup_pack_gzip_bytes": 68966207,
+    "source_pack_sha256": "c9d9d2a88eef32789ba4074de19a532ef0cac1fd24b6a6a45fc3d54ed910cfe5",
+    "startup_pack_bytes": 80759920,
+    "startup_pack_gzip_bytes": 68967835,
     "required_assets": 1748,
     "deferred_assets": 439,
     "category_bytes": {
-      "other": 65934143,
+      "other": 65937783,
       "imported": 14047254
     },
-    "required_transfer_bytes": 74989137,
+    "required_transfer_bytes": 74991472,
     "budget_bytes": 75000000,
     "startup": {
       "files": {
         "index.pck": {
-          "url": "startup/4fe3177a76eaeb30e67d942ddc4e9d1556fece5e947a9d238d81d4ab3fe8003e.br",
-          "bytes": 67222812,
-          "sha256": "4fe3177a76eaeb30e67d942ddc4e9d1556fece5e947a9d238d81d4ab3fe8003e",
-          "decoded_bytes": 80756304,
-          "decoded_sha256": "7588aea58ff1bd23720d37bafc1a0eb1ea8767b460a04a913574b8dbc9e83907"
+          "url": "startup/e7ef9958d166cd283a3acf6ac11b635f3436737affbef93dc225941b9acefe9b.br",
+          "bytes": 67225147,
+          "sha256": "e7ef9958d166cd283a3acf6ac11b635f3436737affbef93dc225941b9acefe9b",
+          "decoded_bytes": 80759920,
+          "decoded_sha256": "22029b69878b833795092c8b54eb2d429585ba77e84b4e858cab49b8bdeb7600"
         },
         "index.wasm": {
           "url": "startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br",
@@ -55,7 +55,7 @@
     "files": 6912,
     "excluded_images": 824,
     "resized_images": 541,
-    "pck_sha256": "503d56bbae80374175083c7920f8ee56d43b03b3620c5188768557c10cc49ce6"
+    "pck_sha256": "c9d9d2a88eef32789ba4074de19a532ef0cac1fd24b6a6a45fc3d54ed910cfe5"
   },
   "files": {
     "content/0002908d3aa50c0c6b8eda486b087f3e443fa2f9c83247ffefbc850847a4da7d.bin": {
@@ -15328,7 +15328,7 @@
     },
     "delivery-report.json": {
       "bytes": 1344,
-      "sha256": "3520dd94737df656de990aab0b847ad9a0e383c98b578fd3b714c7301689d75a"
+      "sha256": "2144344d474c74e235b4c4ba2dda2ded41c8952c331f02c1748463372586d6bf"
     },
     "index.apple-touch-icon.png": {
       "bytes": 9132,
@@ -15344,7 +15344,7 @@
     },
     "index.html": {
       "bytes": 402750,
-      "sha256": "a63a0d48f1b7a7a9b72718401f59f7ac6f720b048635cf7f141ef12f93fbec57"
+      "sha256": "1dd186a5ddde5f7bc0462dd4ebc39e6c1771840289429fd067542f3921bfea08"
     },
     "index.icon.png": {
       "bytes": 5353,
@@ -15355,8 +15355,8 @@
       "sha256": "5b119359f2433fb93727f0347a0fd20fd222ec84ed5b1e00fc13b00165865fe5"
     },
     "index.pck": {
-      "bytes": 80756304,
-      "sha256": "7588aea58ff1bd23720d37bafc1a0eb1ea8767b460a04a913574b8dbc9e83907"
+      "bytes": 80759920,
+      "sha256": "22029b69878b833795092c8b54eb2d429585ba77e84b4e858cab49b8bdeb7600"
     },
     "index.png": {
       "bytes": 70,
@@ -15366,13 +15366,13 @@
       "bytes": 39514754,
       "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
     },
-    "startup/4fe3177a76eaeb30e67d942ddc4e9d1556fece5e947a9d238d81d4ab3fe8003e.br": {
-      "bytes": 67222812,
-      "sha256": "4fe3177a76eaeb30e67d942ddc4e9d1556fece5e947a9d238d81d4ab3fe8003e"
-    },
     "startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br": {
       "bytes": 6902599,
       "sha256": "cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2"
+    },
+    "startup/e7ef9958d166cd283a3acf6ac11b635f3436737affbef93dc225941b9acefe9b.br": {
+      "bytes": 67225147,
+      "sha256": "e7ef9958d166cd283a3acf6ac11b635f3436737affbef93dc225941b9acefe9b"
     },
     "web-content.json": {
       "bytes": 1216834,

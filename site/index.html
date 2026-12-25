@@ -107,7 +107,7 @@ body {
 #status-splash.fullsize--true { bottom:70px; height:calc(100% - 70px); }
 #status-progress { bottom:48px; z-index:2; }
 #status-notice { position:relative; z-index:4; }
-</style><div id="status"><div id="build-version" style="position:absolute;left:24px;bottom:12px;z-index:3;color:#fff1cf;font:16px sans-serif;text-shadow:1px 2px #24182b;pointer-events:none">v2026.12.20-dev</div>
+</style><div id="status"><div id="build-version" style="position:absolute;left:24px;bottom:12px;z-index:3;color:#fff1cf;font:16px sans-serif;text-shadow:1px 2px #24182b;pointer-events:none">v2026.12.24-dev</div>
 			<img id="status-splash" class="show-image--false fullsize--true use-filter--true"  alt="">
 			<progress id="status-progress"></progress>
 			<div id="status-notice"></div>
@@ -152,7 +152,7 @@ body {
 /* A bounded module worker keeps startup decoding off the UI thread. */
 (() => {
     "use strict";
-    const assets = {"files":{"index.pck":{"url":"startup/4fe3177a76eaeb30e67d942ddc4e9d1556fece5e947a9d238d81d4ab3fe8003e.br","bytes":67222812,"sha256":"4fe3177a76eaeb30e67d942ddc4e9d1556fece5e947a9d238d81d4ab3fe8003e","decoded_bytes":80756304,"decoded_sha256":"7588aea58ff1bd23720d37bafc1a0eb1ea8767b460a04a913574b8dbc9e83907"},"index.wasm":{"url":"startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br","bytes":6902599,"sha256":"cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2","decoded_bytes":39514754,"decoded_sha256":"fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"}},"worker":"decoder-1f3f5cb2ddf05d6b/worker-cd76be0a90f19096.js"};
+    const assets = {"files":{"index.pck":{"url":"startup/e7ef9958d166cd283a3acf6ac11b635f3436737affbef93dc225941b9acefe9b.br","bytes":67225147,"sha256":"e7ef9958d166cd283a3acf6ac11b635f3436737affbef93dc225941b9acefe9b","decoded_bytes":80759920,"decoded_sha256":"22029b69878b833795092c8b54eb2d429585ba77e84b4e858cab49b8bdeb7600"},"index.wasm":{"url":"startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br","bytes":6902599,"sha256":"cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2","decoded_bytes":39514754,"decoded_sha256":"fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"}},"worker":"decoder-1f3f5cb2ddf05d6b/worker-cd76be0a90f19096.js"};
     const originalFetch = window.fetch.bind(window);
     const pending = new Map();
     let worker = null, nextId = 1;
@@ -522,9 +522,9 @@ body {
 
 </script>
 <script id="catiators-startup" type="application/x-catiators-startup">
-const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "index", "experimentalVK": false, "fileSizes": {"index.pck": 80756304, "index.wasm": 39514754}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4};
+const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "index", "experimentalVK": false, "fileSizes": {"index.pck": 80759920, "index.wasm": 39514754}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4};
 const GODOT_THREADS_ENABLED = false;
-const GAME_PACK_URL = "index.pck?v=7588aea58ff1bd23720d37bafc1a0eb1ea8767b460a04a913574b8dbc9e83907";
+const GAME_PACK_URL = "index.pck?v=22029b69878b833795092c8b54eb2d429585ba77e84b4e858cab49b8bdeb7600";
 GODOT_CONFIG.fileSizes[GAME_PACK_URL] = GODOT_CONFIG.fileSizes["index.pck"];
 window.catiatorsDiagnostics.prepare(GODOT_CONFIG);
 const engine = new Engine(GODOT_CONFIG);
@@ -710,7 +710,7 @@ window.catiatorsDiagnostics.stage("feature_missing");
 /* Local recovery breadcrumbs; opt-in counters share through the consent-gated recorder. */
 (() => {
     "use strict";
-    const build = {"release": "catiators@ffc36ca7d97148ab6c9a54bec36052b5e8288790", "pack_bytes": 80756304};
+    const build = {"release": "catiators@9f74ec1c6aa3182925de722047d2ec26623ec140", "pack_bytes": 80759920};
     const query = new URLSearchParams(location.search);
     const enabled = query.get("diagnostics") === "1";
     const recovery = query.get("diagnostics") === "read";
