@@ -1,16 +1,16 @@
 {
   "source_repository": "nalfeo/Catiators",
-  "source_commit": "b95e156c8ca3bbfe14f7cb2ba31b7b3608a36bc1",
+  "source_commit": "f80aed373c3c81a1a464a39f60e0147fec104aa4",
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@b95e156c8ca3bbfe14f7cb2ba31b7b3608a36bc1",
+    "release": "catiators@f80aed373c3c81a1a464a39f60e0147fec104aa4",
     "sentry": true
   },
-  "published_utc": "2026-12-26T06:43:22.776393+00:00",
-  "previous_public_commit": "387721751001b8a8bb5d89a6e61d156fcfcc1195",
+  "published_utc": "2026-12-26T16:37:28.715389+00:00",
+  "previous_public_commit": "1199bf7dda2d69262b1cb992a088c6856530d6a4",
   "build_origin": "local_windows",
   "source_ci_run": null,
   "source_ci_result": "not_run",
-  "source_validation": "Windows automatic delta gate bbf4924c6ad44fdb8665f9484fe241da on b95e156c8ca3bbfe14f7cb2ba31b7b3608a36bc1 and local Chromium delivery check"
+  "source_validation": "Windows 11 local delta checks passed, 1284 Python and 2590 Godot tests, 6 gameplay smoke cases, Chromium all-assets and simulated mobile gamepad checks passed"
 }
