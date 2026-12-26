@@ -1,16 +1,16 @@
 {
   "source_repository": "nalfeo/Catiators",
-  "source_commit": "9f74ec1c6aa3182925de722047d2ec26623ec140",
+  "source_commit": "b95e156c8ca3bbfe14f7cb2ba31b7b3608a36bc1",
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@9f74ec1c6aa3182925de722047d2ec26623ec140",
+    "release": "catiators@b95e156c8ca3bbfe14f7cb2ba31b7b3608a36bc1",
     "sentry": true
   },
-  "published_utc": "2026-12-25T05:06:50.695350+00:00",
-  "previous_public_commit": "1e0b1ba0d9f696c035a5c89ce56ac37dc5e23f30",
+  "published_utc": "2026-12-26T06:43:22.776393+00:00",
+  "previous_public_commit": "387721751001b8a8bb5d89a6e61d156fcfcc1195",
   "build_origin": "local_windows",
   "source_ci_run": null,
   "source_ci_result": "not_run",
-  "source_validation": "Windows check 7aa554cf84634a50966f37ce5b713327 passed, release export f99eedc22b4e4577a9c9fc1d80093099, node scripts/check_web_delivery.cjs exports/site/Catiators WEB_DELIVERY_BROWSER_OK"
+  "source_validation": "Windows automatic delta gate bbf4924c6ad44fdb8665f9484fe241da on b95e156c8ca3bbfe14f7cb2ba31b7b3608a36bc1 and local Chromium delivery check"
 }

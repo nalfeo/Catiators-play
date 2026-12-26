@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "build_version": "2026.12.24-dev",
+  "build_version": "2026.12.25-dev",
   "engine": "4.7.2.stable.official.ed1daf0bf",
   "preset": "Web",
   "mode": "release",
@@ -10,30 +10,30 @@
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@9f74ec1c6aa3182925de722047d2ec26623ec140",
+    "release": "catiators@b95e156c8ca3bbfe14f7cb2ba31b7b3608a36bc1",
     "sentry": true
   },
   "delivery": {
     "schema": 1,
-    "source_pack_sha256": "c9d9d2a88eef32789ba4074de19a532ef0cac1fd24b6a6a45fc3d54ed910cfe5",
-    "startup_pack_bytes": 80759920,
-    "startup_pack_gzip_bytes": 68967835,
-    "required_assets": 1748,
-    "deferred_assets": 439,
+    "source_pack_sha256": "185d23841ce9a5e06b2a5174378bb2cf0ed09ccc7eda00ef2b3275aa6ca5a4b2",
+    "startup_pack_bytes": 80425664,
+    "startup_pack_gzip_bytes": 68635937,
+    "required_assets": 1747,
+    "deferred_assets": 440,
     "category_bytes": {
-      "other": 65937783,
+      "other": 65603250,
       "imported": 14047254
     },
-    "required_transfer_bytes": 74991472,
+    "required_transfer_bytes": 74650390,
     "budget_bytes": 75000000,
     "startup": {
       "files": {
         "index.pck": {
-          "url": "startup/e7ef9958d166cd283a3acf6ac11b635f3436737affbef93dc225941b9acefe9b.br",
-          "bytes": 67225147,
-          "sha256": "e7ef9958d166cd283a3acf6ac11b635f3436737affbef93dc225941b9acefe9b",
-          "decoded_bytes": 80759920,
-          "decoded_sha256": "22029b69878b833795092c8b54eb2d429585ba77e84b4e858cab49b8bdeb7600"
+          "url": "startup/2f4932472042eb6c9c09650821a7af9d8e7f2376ed72913df8299f2954a5de64.br",
+          "bytes": 66884064,
+          "sha256": "2f4932472042eb6c9c09650821a7af9d8e7f2376ed72913df8299f2954a5de64",
+          "decoded_bytes": 80425664,
+          "decoded_sha256": "dbba4798f95259bf74476461b6f64a96bd08cc4e164ec9d6a0dcc4d1aa06916c"
         },
         "index.wasm": {
           "url": "startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br",
@@ -45,17 +45,17 @@
       },
       "worker": "decoder-1f3f5cb2ddf05d6b/worker-cd76be0a90f19096.js"
     },
-    "shell_upper_bound_bytes": 863726,
+    "shell_upper_bound_bytes": 863727,
     "transport": "brotli-worker",
     "pillow": "12.3.0"
   },
   "asset_policy": {
     "schema": 1,
     "policy_sha256": "79cf2694813781da92b6a628a0c44c1d615da2b8481a97ae3f469a1c44ac088c",
-    "files": 6912,
+    "files": 6918,
     "excluded_images": 824,
     "resized_images": 541,
-    "pck_sha256": "c9d9d2a88eef32789ba4074de19a532ef0cac1fd24b6a6a45fc3d54ed910cfe5"
+    "pck_sha256": "185d23841ce9a5e06b2a5174378bb2cf0ed09ccc7eda00ef2b3275aa6ca5a4b2"
   },
   "files": {
     "content/0002908d3aa50c0c6b8eda486b087f3e443fa2f9c83247ffefbc850847a4da7d.bin": {
@@ -15328,7 +15328,7 @@
     },
     "delivery-report.json": {
       "bytes": 1344,
-      "sha256": "2144344d474c74e235b4c4ba2dda2ded41c8952c331f02c1748463372586d6bf"
+      "sha256": "890851b7fd17d70ecf3c241f8c15361d54c880a8005b746303d507de7eec14ce"
     },
     "index.apple-touch-icon.png": {
       "bytes": 9132,
@@ -15343,8 +15343,8 @@
       "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
     },
     "index.html": {
-      "bytes": 402750,
-      "sha256": "1dd186a5ddde5f7bc0462dd4ebc39e6c1771840289429fd067542f3921bfea08"
+      "bytes": 402751,
+      "sha256": "3875d4cd077cc1b8a6048894e76056d2b49aa8ea1af7492da5004fd9886036c1"
     },
     "index.icon.png": {
       "bytes": 5353,
@@ -15355,8 +15355,8 @@
       "sha256": "5b119359f2433fb93727f0347a0fd20fd222ec84ed5b1e00fc13b00165865fe5"
     },
     "index.pck": {
-      "bytes": 80759920,
-      "sha256": "22029b69878b833795092c8b54eb2d429585ba77e84b4e858cab49b8bdeb7600"
+      "bytes": 80425664,
+      "sha256": "dbba4798f95259bf74476461b6f64a96bd08cc4e164ec9d6a0dcc4d1aa06916c"
     },
     "index.png": {
       "bytes": 70,
@@ -15366,17 +15366,17 @@
       "bytes": 39514754,
       "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
     },
+    "startup/2f4932472042eb6c9c09650821a7af9d8e7f2376ed72913df8299f2954a5de64.br": {
+      "bytes": 66884064,
+      "sha256": "2f4932472042eb6c9c09650821a7af9d8e7f2376ed72913df8299f2954a5de64"
+    },
     "startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br": {
       "bytes": 6902599,
       "sha256": "cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2"
     },
-    "startup/e7ef9958d166cd283a3acf6ac11b635f3436737affbef93dc225941b9acefe9b.br": {
-      "bytes": 67225147,
-      "sha256": "e7ef9958d166cd283a3acf6ac11b635f3436737affbef93dc225941b9acefe9b"
-    },
     "web-content.json": {
-      "bytes": 1216834,
-      "sha256": "e6c8a601ae384f31f23d32439c566b3deae0f2fa3be3bc68da8cb34423f085c8"
+      "bytes": 1216835,
+      "sha256": "e0bf6cfddf7a2414183808bf320193ce085f1d077396f5dadec785018d107ff4"
     }
   }
 }
