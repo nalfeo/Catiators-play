@@ -10,30 +10,30 @@
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@f80aed373c3c81a1a464a39f60e0147fec104aa4",
+    "release": "catiators@bfbcfd0501fcbe7221cb77524e77806651e87ea1",
     "sentry": true
   },
   "delivery": {
     "schema": 1,
-    "source_pack_sha256": "12841d679dd08b6b28d9fec426571edbf23c7ae7fb3448f9399ec92368c8a52a",
-    "startup_pack_bytes": 80481232,
-    "startup_pack_gzip_bytes": 68647386,
+    "source_pack_sha256": "df6317f862eac3c42018516ab3b5261e20a2401a338b0122e0e7a665b2e140ad",
+    "startup_pack_bytes": 80520512,
+    "startup_pack_gzip_bytes": 68686173,
     "required_assets": 1747,
     "deferred_assets": 440,
     "category_bytes": {
-      "other": 65658780,
+      "other": 65698116,
       "imported": 14047254
     },
-    "required_transfer_bytes": 74660827,
+    "required_transfer_bytes": 74704600,
     "budget_bytes": 75000000,
     "startup": {
       "files": {
         "index.pck": {
-          "url": "startup/855f8941351067e900ec106031efce48434e89241d36465cca809c2868c162f9.br",
-          "bytes": 66894501,
-          "sha256": "855f8941351067e900ec106031efce48434e89241d36465cca809c2868c162f9",
-          "decoded_bytes": 80481232,
-          "decoded_sha256": "050b1209811c0d259a3a2fc1b9ffabba60ecd68d975c1915a8217b762ac7c08e"
+          "url": "startup/a58657f99958c49b086023ef114615717074b9879e04413349a827f1f181ebe0.br",
+          "bytes": 66938274,
+          "sha256": "a58657f99958c49b086023ef114615717074b9879e04413349a827f1f181ebe0",
+          "decoded_bytes": 80520512,
+          "decoded_sha256": "5ee9170b627013553cc2206f93745177a64a011ab9678aa216ace3fbd05764e8"
         },
         "index.wasm": {
           "url": "startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br",
@@ -55,7 +55,7 @@
     "files": 6918,
     "excluded_images": 824,
     "resized_images": 541,
-    "pck_sha256": "12841d679dd08b6b28d9fec426571edbf23c7ae7fb3448f9399ec92368c8a52a"
+    "pck_sha256": "df6317f862eac3c42018516ab3b5261e20a2401a338b0122e0e7a665b2e140ad"
   },
   "files": {
     "content/0002908d3aa50c0c6b8eda486b087f3e443fa2f9c83247ffefbc850847a4da7d.bin": {
@@ -15328,7 +15328,7 @@
     },
     "delivery-report.json": {
       "bytes": 1344,
-      "sha256": "22c0c0bfaf64580f9ea15d5e2bd433fbd359df333dbb6be596df9829ad1c4cbe"
+      "sha256": "d2d6333a515e86d91547fa1ae89bea9310001436e493e3fbd4ae792a59c19475"
     },
     "index.apple-touch-icon.png": {
       "bytes": 9132,
@@ -15344,7 +15344,7 @@
     },
     "index.html": {
       "bytes": 402751,
-      "sha256": "4d9ee29acec3a7b468b9268b41f1f481a94b6e79f04cbd53408d91c7eebf5c6a"
+      "sha256": "576d1d3ed45713687ce29d2dbc8206a8bdba518e5c90986fb0590abebc01bb82"
     },
     "index.icon.png": {
       "bytes": 5353,
@@ -15355,8 +15355,8 @@
       "sha256": "5b119359f2433fb93727f0347a0fd20fd222ec84ed5b1e00fc13b00165865fe5"
     },
     "index.pck": {
-      "bytes": 80481232,
-      "sha256": "050b1209811c0d259a3a2fc1b9ffabba60ecd68d975c1915a8217b762ac7c08e"
+      "bytes": 80520512,
+      "sha256": "5ee9170b627013553cc2206f93745177a64a011ab9678aa216ace3fbd05764e8"
     },
     "index.png": {
       "bytes": 70,
@@ -15366,9 +15366,9 @@
       "bytes": 39514754,
       "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
     },
-    "startup/855f8941351067e900ec106031efce48434e89241d36465cca809c2868c162f9.br": {
-      "bytes": 66894501,
-      "sha256": "855f8941351067e900ec106031efce48434e89241d36465cca809c2868c162f9"
+    "startup/a58657f99958c49b086023ef114615717074b9879e04413349a827f1f181ebe0.br": {
+      "bytes": 66938274,
+      "sha256": "a58657f99958c49b086023ef114615717074b9879e04413349a827f1f181ebe0"
     },
     "startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br": {
       "bytes": 6902599,
