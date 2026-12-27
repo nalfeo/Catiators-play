@@ -1,16 +1,16 @@
 {
   "source_repository": "nalfeo/Catiators",
-  "source_commit": "bfbcfd0501fcbe7221cb77524e77806651e87ea1",
+  "source_commit": "8ef61ea43b89ac142d196c3cd098db935b968c81",
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@bfbcfd0501fcbe7221cb77524e77806651e87ea1",
+    "release": "catiators@8ef61ea43b89ac142d196c3cd098db935b968c81",
     "sentry": true
   },
-  "published_utc": "2026-12-27T04:49:19.856133+00:00",
-  "previous_public_commit": "33f88639d64865d55bcca006b4f3911975b0b322",
+  "published_utc": "2026-12-27T14:58:43.413027+00:00",
+  "previous_public_commit": "d6c71ebb9c7b2c6c04700ab6c7a0ed36bfdce2d3",
   "build_origin": "local_windows",
   "source_ci_run": null,
   "source_ci_result": "not_run",
-  "source_validation": "Windows delta gate 134a74fdb749405ba4cc2b46faa32eb6 passed including 3013 Godot tests, gameplay smoke and Web export. Chromium preflight passed. Live browser verification runs after deployment."
+  "source_validation": "Windows local gate 5f31a1fd014542288751a3fdd942fda1 passed on 8ef61ea4. 1285 Python tests, Web package probes and Chromium delivery passed. Simulated gamepad without connection event reached wave one, paused and resumed. Physical controllers unverified."
 }

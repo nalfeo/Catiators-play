@@ -107,13 +107,13 @@ body {
 #status-splash.fullsize--true { bottom:70px; height:calc(100% - 70px); }
 #status-progress { bottom:48px; z-index:2; }
 #status-notice { position:relative; z-index:4; }
-</style><div id="status"><div id="build-version" style="position:absolute;left:24px;bottom:12px;z-index:3;color:#fff1cf;font:16px sans-serif;text-shadow:1px 2px #24182b;pointer-events:none">v2026.12.26-dev</div>
+</style><div id="status"><div id="build-version" style="position:absolute;left:24px;bottom:12px;z-index:3;color:#fff1cf;font:16px sans-serif;text-shadow:1px 2px #24182b;pointer-events:none">v2026.12.27-dev</div>
 			<img id="status-splash" class="show-image--false fullsize--true use-filter--true"  alt="">
 			<progress id="status-progress"></progress>
 			<div id="status-notice"></div>
 		</div>
 
-		<script id="catiators-engine" type="application/x-catiators-loader" data-engine-src="index.js?v=5b119359f2433fb93727f0347a0fd20fd222ec84ed5b1e00fc13b00165865fe5"></script>
+		<script id="catiators-engine" type="application/x-catiators-loader" data-engine-src="index.js?v=0051a194a0f717c3c16712314e1e68764b79fbb6bbdcba78168e8b34e8928b94"></script>
 		<script>
 /* Yield between engine frames instead of waiting inside the Web main thread. */
 (() => {
@@ -152,7 +152,7 @@ body {
 /* A bounded module worker keeps startup decoding off the UI thread. */
 (() => {
     "use strict";
-    const assets = {"files":{"index.pck":{"url":"startup/a58657f99958c49b086023ef114615717074b9879e04413349a827f1f181ebe0.br","bytes":66938274,"sha256":"a58657f99958c49b086023ef114615717074b9879e04413349a827f1f181ebe0","decoded_bytes":80520512,"decoded_sha256":"5ee9170b627013553cc2206f93745177a64a011ab9678aa216ace3fbd05764e8"},"index.wasm":{"url":"startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br","bytes":6902599,"sha256":"cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2","decoded_bytes":39514754,"decoded_sha256":"fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"}},"worker":"decoder-1f3f5cb2ddf05d6b/worker-cd76be0a90f19096.js"};
+    const assets = {"files":{"index.pck":{"url":"startup/0c6d0f64c885062e9ad90eab1f65142ffbe6389d1670d4d0fd787b8154420983.br","bytes":66943781,"sha256":"0c6d0f64c885062e9ad90eab1f65142ffbe6389d1670d4d0fd787b8154420983","decoded_bytes":80520512,"decoded_sha256":"41d4117489745466b9d0a338517726ede4438e5c8dcaa5c362c58c0c7eba6648"},"index.wasm":{"url":"startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br","bytes":6902599,"sha256":"cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2","decoded_bytes":39514754,"decoded_sha256":"fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"}},"worker":"decoder-1f3f5cb2ddf05d6b/worker-cd76be0a90f19096.js"};
     const originalFetch = window.fetch.bind(window);
     const pending = new Map();
     let worker = null, nextId = 1;
@@ -524,7 +524,7 @@ body {
 <script id="catiators-startup" type="application/x-catiators-startup">
 const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "index", "experimentalVK": false, "fileSizes": {"index.pck": 80520512, "index.wasm": 39514754}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4};
 const GODOT_THREADS_ENABLED = false;
-const GAME_PACK_URL = "index.pck?v=5ee9170b627013553cc2206f93745177a64a011ab9678aa216ace3fbd05764e8";
+const GAME_PACK_URL = "index.pck?v=41d4117489745466b9d0a338517726ede4438e5c8dcaa5c362c58c0c7eba6648";
 GODOT_CONFIG.fileSizes[GAME_PACK_URL] = GODOT_CONFIG.fileSizes["index.pck"];
 window.catiatorsDiagnostics.prepare(GODOT_CONFIG);
 const engine = new Engine(GODOT_CONFIG);
@@ -710,7 +710,7 @@ window.catiatorsDiagnostics.stage("feature_missing");
 /* Local recovery breadcrumbs; opt-in counters share through the consent-gated recorder. */
 (() => {
     "use strict";
-    const build = {"release": "catiators@bfbcfd0501fcbe7221cb77524e77806651e87ea1", "pack_bytes": 80520512};
+    const build = {"release": "catiators@8ef61ea43b89ac142d196c3cd098db935b968c81", "pack_bytes": 80520512};
     const query = new URLSearchParams(location.search);
     const enabled = query.get("diagnostics") === "1";
     const recovery = query.get("diagnostics") === "read";
