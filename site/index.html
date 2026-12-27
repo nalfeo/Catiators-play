@@ -93,7 +93,8 @@ body {
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 <meta name="theme-color" content="#202337">
-	</head>
+	<link rel="manifest" href="game.webmanifest">
+</head>
 	<body>
 		<canvas id="canvas">
 			Your browser does not support the canvas tag.
@@ -152,7 +153,7 @@ body {
 /* A bounded module worker keeps startup decoding off the UI thread. */
 (() => {
     "use strict";
-    const assets = {"files":{"index.pck":{"url":"startup/0c6d0f64c885062e9ad90eab1f65142ffbe6389d1670d4d0fd787b8154420983.br","bytes":66943781,"sha256":"0c6d0f64c885062e9ad90eab1f65142ffbe6389d1670d4d0fd787b8154420983","decoded_bytes":80520512,"decoded_sha256":"41d4117489745466b9d0a338517726ede4438e5c8dcaa5c362c58c0c7eba6648"},"index.wasm":{"url":"startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br","bytes":6902599,"sha256":"cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2","decoded_bytes":39514754,"decoded_sha256":"fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"}},"worker":"decoder-1f3f5cb2ddf05d6b/worker-cd76be0a90f19096.js"};
+    const assets = {"files":{"index.pck":{"url":"startup/dc9636b87a7a52208b7ac9c53432924510c4b26c081ba262c534f20a25125720.br","bytes":66932926,"sha256":"dc9636b87a7a52208b7ac9c53432924510c4b26c081ba262c534f20a25125720","decoded_bytes":80520512,"decoded_sha256":"67a0261e6c06103047de7274a6688f5299d2676e101cdc2baa9f7dc24c4e54e4"},"index.wasm":{"url":"startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br","bytes":6902599,"sha256":"cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2","decoded_bytes":39514754,"decoded_sha256":"fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"}},"worker":"decoder-1f3f5cb2ddf05d6b/worker-cd76be0a90f19096.js"};
     const originalFetch = window.fetch.bind(window);
     const pending = new Map();
     let worker = null, nextId = 1;
@@ -179,15 +180,22 @@ body {
             worker.postMessage({id, bytes, expected}, [bytes]);
         });
     }
-    // One decoded entry per logical startup file at this site. A different
-    // build may replace it; always check the digest from the current shell.
+    // Keep the active offline build intact while the next pack downloads.
+    const saved = new Set();
+    async function savedStartup(name) {
+        saved.add(name);
+        if (saved.size !== Object.keys(assets.files).length || !window.navigator?.serviceWorker) return;
+        try {
+            await navigator.serviceWorker.register(new URL("offline.js", root), {updateViaCache:"none"});
+        } catch (_) { /* Storage and worker permissions never gate online play. */ }
+    }
     let startupCache;
     function cache() {
         return startupCache ??= Promise.resolve().then(() => caches.open("catiators-startup-v1")).catch(() => null);
     }
     async function loadStartup(name, record, options) {
         const storage = await cache();
-        const key = new URL(".decoded/" + name, root).href;
+        const key = new URL(".decoded/" + record.decoded_sha256, root).href;
         if (storage) {
             try {
                 const hit = await storage.match(key);
@@ -195,6 +203,7 @@ body {
                     const bytes = await hit.arrayBuffer();
                     if (bytes.byteLength === record.decoded_bytes && hex(await crypto.subtle.digest("SHA-256", bytes)) === record.decoded_sha256) {
                         window.catiatorsDownloadMetrics.cached_decoded_bytes += bytes.byteLength;
+                        savedStartup(name);
                         return bytes;
                     }
                 }
@@ -209,7 +218,8 @@ body {
         if (storage) {
             // Start the write alongside engine initialization. Quota pressure
             // must not delay or prevent play.
-            storage.put(key, new Response(decoded, {headers:{"X-Content-SHA256":record.decoded_sha256}})).catch(() => {});
+            storage.put(key, new Response(decoded, {headers:{"X-Content-SHA256":record.decoded_sha256}}))
+                .then(() => savedStartup(name)).catch(() => {});
         }
         return decoded;
     }
@@ -524,7 +534,7 @@ body {
 <script id="catiators-startup" type="application/x-catiators-startup">
 const GODOT_CONFIG = {"args": [], "canvasResizePolicy": 2, "emscriptenPoolSize": 8, "ensureCrossOriginIsolationHeaders": true, "executable": "index", "experimentalVK": false, "fileSizes": {"index.pck": 80520512, "index.wasm": 39514754}, "focusCanvas": true, "gdextensionLibs": [], "godotPoolSize": 4};
 const GODOT_THREADS_ENABLED = false;
-const GAME_PACK_URL = "index.pck?v=41d4117489745466b9d0a338517726ede4438e5c8dcaa5c362c58c0c7eba6648";
+const GAME_PACK_URL = "index.pck?v=67a0261e6c06103047de7274a6688f5299d2676e101cdc2baa9f7dc24c4e54e4";
 GODOT_CONFIG.fileSizes[GAME_PACK_URL] = GODOT_CONFIG.fileSizes["index.pck"];
 window.catiatorsDiagnostics.prepare(GODOT_CONFIG);
 const engine = new Engine(GODOT_CONFIG);
@@ -710,7 +720,7 @@ window.catiatorsDiagnostics.stage("feature_missing");
 /* Local recovery breadcrumbs; opt-in counters share through the consent-gated recorder. */
 (() => {
     "use strict";
-    const build = {"release": "catiators@8ef61ea43b89ac142d196c3cd098db935b968c81", "pack_bytes": 80520512};
+    const build = {"release": "catiators@0f6fa7ba910dbaa669d48b48647e21baeb37f6e7", "pack_bytes": 80520512};
     const query = new URLSearchParams(location.search);
     const enabled = query.get("diagnostics") === "1";
     const recovery = query.get("diagnostics") === "read";

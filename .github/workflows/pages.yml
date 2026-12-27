@@ -52,8 +52,9 @@ jobs:
               assert 0 < delivery['required_transfer_bytes'] <= 75_000_000
               assert json.loads((site / 'delivery-report.json').read_text()) == delivery
               extra = set(manifest['files']) - expected
-              assert {'web-content.json', 'delivery-report.json'} <= extra
-              for name in extra - {'web-content.json', 'delivery-report.json'}:
+              metadata = {'web-content.json', 'delivery-report.json', 'game.webmanifest', 'offline.js'}
+              assert metadata <= extra
+              for name in extra - metadata:
                   assert re.fullmatch(r'(content/[0-9a-f]{64}\.bin|startup/[0-9a-f]{64}\.br|decoder-[0-9a-f]{16}/(worker-[0-9a-f]{16}\.js|brotli-decoder\.mjs|LICENSE|LICENSE-MIT))', name), name
               assert expected <= set(manifest['files'])
               expected = set(manifest['files'])
@@ -65,7 +66,7 @@ jobs:
                   assert manifest['files'][transport['url']] == {'bytes': transport['bytes'], 'sha256': transport['sha256']}
               assert set(delivery['startup']['files']) == {'index.pck', 'index.wasm'}
               assert delivery['startup']['worker'] in expected
-              shell = sum(record['bytes'] for name, record in manifest['files'].items() if Path(name).suffix in {'.html', '.js', '.mjs', '.png', '.svg', '.ico'})
+              shell = sum(record['bytes'] for name, record in manifest['files'].items() if Path(name).suffix in {'.html', '.js', '.mjs', '.png', '.svg', '.ico', '.webmanifest'})
               assert shell == delivery['shell_upper_bound_bytes']
               assert shell + sum(x['bytes'] for x in delivery['startup']['files'].values()) == delivery['required_transfer_bytes']
               content = json.loads((site / 'web-content.json').read_text())

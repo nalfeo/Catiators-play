@@ -1,16 +1,16 @@
 {
   "source_repository": "nalfeo/Catiators",
-  "source_commit": "8ef61ea43b89ac142d196c3cd098db935b968c81",
+  "source_commit": "0f6fa7ba910dbaa669d48b48647e21baeb37f6e7",
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@8ef61ea43b89ac142d196c3cd098db935b968c81",
+    "release": "catiators@0f6fa7ba910dbaa669d48b48647e21baeb37f6e7",
     "sentry": true
   },
-  "published_utc": "2026-12-27T14:58:43.413027+00:00",
-  "previous_public_commit": "d6c71ebb9c7b2c6c04700ab6c7a0ed36bfdce2d3",
+  "published_utc": "2026-12-27T22:30:05.606239+00:00",
+  "previous_public_commit": "0ddf92b8cc36be396814dfd8852c11006d3a12c3",
   "build_origin": "local_windows",
   "source_ci_run": null,
   "source_ci_result": "not_run",
-  "source_validation": "Windows local gate 5f31a1fd014542288751a3fdd942fda1 passed on 8ef61ea4. 1285 Python tests, Web package probes and Chromium delivery passed. Simulated gamepad without connection event reached wave one, paused and resumed. Physical controllers unverified."
+  "source_validation": "Windows local delta acceptance 235a740872f14aa0a77544a6fa02de8c for 0f6fa7ba: 1285 tests, Web export and Chromium delivery passed. Offline relaunch to House Home passed in Chromium and WebKit with server disconnected."
 }

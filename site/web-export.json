@@ -10,30 +10,30 @@
   "telemetry": {
     "environment": "playtest",
     "posthog": true,
-    "release": "catiators@8ef61ea43b89ac142d196c3cd098db935b968c81",
+    "release": "catiators@0f6fa7ba910dbaa669d48b48647e21baeb37f6e7",
     "sentry": true
   },
   "delivery": {
     "schema": 1,
-    "source_pack_sha256": "731372f2409c2c09e6c2c4803ef7a3f7bcc85c77d5db362339e1480e76aa7125",
+    "source_pack_sha256": "7d77863df45175e16ec3c186a56cc8aadd81c62537db3800d0aec534d5e59259",
     "startup_pack_bytes": 80520512,
-    "startup_pack_gzip_bytes": 68686172,
+    "startup_pack_gzip_bytes": 68686171,
     "required_assets": 1747,
     "deferred_assets": 440,
     "category_bytes": {
       "other": 65698116,
       "imported": 14047254
     },
-    "required_transfer_bytes": 74710803,
+    "required_transfer_bytes": 74704866,
     "budget_bytes": 75000000,
     "startup": {
       "files": {
         "index.pck": {
-          "url": "startup/0c6d0f64c885062e9ad90eab1f65142ffbe6389d1670d4d0fd787b8154420983.br",
-          "bytes": 66943781,
-          "sha256": "0c6d0f64c885062e9ad90eab1f65142ffbe6389d1670d4d0fd787b8154420983",
+          "url": "startup/dc9636b87a7a52208b7ac9c53432924510c4b26c081ba262c534f20a25125720.br",
+          "bytes": 66932926,
+          "sha256": "dc9636b87a7a52208b7ac9c53432924510c4b26c081ba262c534f20a25125720",
           "decoded_bytes": 80520512,
-          "decoded_sha256": "41d4117489745466b9d0a338517726ede4438e5c8dcaa5c362c58c0c7eba6648"
+          "decoded_sha256": "67a0261e6c06103047de7274a6688f5299d2676e101cdc2baa9f7dc24c4e54e4"
         },
         "index.wasm": {
           "url": "startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br",
@@ -45,7 +45,7 @@
       },
       "worker": "decoder-1f3f5cb2ddf05d6b/worker-cd76be0a90f19096.js"
     },
-    "shell_upper_bound_bytes": 864423,
+    "shell_upper_bound_bytes": 869341,
     "transport": "brotli-worker",
     "pillow": "12.3.0"
   },
@@ -55,7 +55,7 @@
     "files": 6918,
     "excluded_images": 824,
     "resized_images": 541,
-    "pck_sha256": "731372f2409c2c09e6c2c4803ef7a3f7bcc85c77d5db362339e1480e76aa7125"
+    "pck_sha256": "7d77863df45175e16ec3c186a56cc8aadd81c62537db3800d0aec534d5e59259"
   },
   "files": {
     "content/0002908d3aa50c0c6b8eda486b087f3e443fa2f9c83247ffefbc850847a4da7d.bin": {
@@ -15328,7 +15328,11 @@
     },
     "delivery-report.json": {
       "bytes": 1344,
-      "sha256": "a814a3984bb7f73dff78ae05c582bfb9ad5cc65b13c789d48a1c0805b11d7f5e"
+      "sha256": "ce4fc7361ea1c5450661821e96e7b004ae8dee607378ad3af3c56a96124eb338"
+    },
+    "game.webmanifest": {
+      "bytes": 171,
+      "sha256": "6a4d4e825bf182c62d93e4953e6500f29c47124b1b73d8d27272d48d0cb8ec32"
     },
     "index.apple-touch-icon.png": {
       "bytes": 9132,
@@ -15343,8 +15347,8 @@
       "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
     },
     "index.html": {
-      "bytes": 402751,
-      "sha256": "09092a0ba480927b22889a9f90e3999186983a0922dee1ffdf5685add9de7f05"
+      "bytes": 403238,
+      "sha256": "912c84cf215de4fa6bf308f233dedb401334ba4d5e1dc9888dc2f6942e6be482"
     },
     "index.icon.png": {
       "bytes": 5353,
@@ -15356,7 +15360,7 @@
     },
     "index.pck": {
       "bytes": 80520512,
-      "sha256": "41d4117489745466b9d0a338517726ede4438e5c8dcaa5c362c58c0c7eba6648"
+      "sha256": "67a0261e6c06103047de7274a6688f5299d2676e101cdc2baa9f7dc24c4e54e4"
     },
     "index.png": {
       "bytes": 70,
@@ -15366,13 +15370,17 @@
       "bytes": 39514754,
       "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
     },
-    "startup/0c6d0f64c885062e9ad90eab1f65142ffbe6389d1670d4d0fd787b8154420983.br": {
-      "bytes": 66943781,
-      "sha256": "0c6d0f64c885062e9ad90eab1f65142ffbe6389d1670d4d0fd787b8154420983"
+    "offline.js": {
+      "bytes": 4260,
+      "sha256": "435e62857c1c216de6e69d7936c5ba937c9e4527b8eae4c5d3fb2292430c7f2d"
     },
     "startup/cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2.br": {
       "bytes": 6902599,
       "sha256": "cdb9288f9e01d56f3a6643b68436eb0f9016d77bb7cad6f4ee007b47bbb8ecc2"
+    },
+    "startup/dc9636b87a7a52208b7ac9c53432924510c4b26c081ba262c534f20a25125720.br": {
+      "bytes": 66932926,
+      "sha256": "dc9636b87a7a52208b7ac9c53432924510c4b26c081ba262c534f20a25125720"
     },
     "web-content.json": {
       "bytes": 1216835,
